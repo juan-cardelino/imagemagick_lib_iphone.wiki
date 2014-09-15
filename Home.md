@@ -14,9 +14,9 @@ I’ve made it in two steps, first compiled magick (C version) as provided by Cl
 
 ## Magick Compilation
 I had partial success, I found several issues that I list below. I was able to fix most of them, but one remains bothering me.
-1.  I had to edit env.sh to change libpng version, because the script asked for 1.6.10, and current version is 1.6.13.
-2. It complained when compiling magick (after delegates) that it couldn’t find fontconfig, and as I don’t need it on mobile, I edited im_compile.sh to add the -—without-fontconfig (line 41). That went well, and it stopped complaining.
-3. Same happened with libcms2, I tried to add --without-lcms --without-lcms2 to the same line of im_compile.sh but it kept asking for it. After that I’ve found out that your scripts have some sort of ‘memory’. I deleted the whole build directory and then worked again.
+1. I had to edit env.sh to change libpng version, because the script asked for 1.6.10, and current version is 1.6.13.
+1. It complained when compiling magick (after delegates) that it couldn’t find fontconfig, and as I don’t need it on mobile, I edited im_compile.sh to add the -—without-fontconfig (line 41). That went well, and it stopped complaining.
+1. Same happened with libcms2, I tried to add --without-lcms --without-lcms2 to the same line of im_compile.sh but it kept asking for it. After that I’ve found out that your scripts have some sort of ‘memory’. I deleted the whole build directory and then worked again.
 4. When trying the generated libraries in xcode, lib tiff complained about undefined references to lzma. I tried the following:
 4.1. modify both compile_im.sh and compile_tiff.sh and add the option —disable-lzma. This didn’t work. Generated lib tiff kept asking for lama
 4.2. Searched in the available frameworks and added liblzma (in build phases)
