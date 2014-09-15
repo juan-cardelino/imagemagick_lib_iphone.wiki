@@ -19,11 +19,11 @@ I had partial success, I found several issues that I list below. I was able to f
   1. Same happened with libcms2, I tried to add --without-lcms --without-lcms2 to the same line of im_compile.sh but it kept asking for it. After that I’ve found out that your scripts have some sort of ‘memory’. I deleted the whole build directory and then worked again.
   1. When trying the generated libraries in xcode, lib tiff complained about undefined references to lzma. I tried the following:
      1. modify both compile_im.sh and compile_tiff.sh and add the option —disable-lzma. This didn’t work. Generated lib tiff kept asking for lama
-4.2. Searched in the available frameworks and added liblzma (in build phases)
+     2. Searched in the available frameworks and added liblzma (in build phases)
 
 ## Magick++ Compilation
 In order to compile magick++ I had to make several changes.
-1) Enable —with-magick-plus-plus
-2) Define CXX variable with proper compiler and CXXFLAGS with the arch flags, and add them to both intel and arm compilations
-3) Add a new block of code joining all versions of libMagick++
-4) When testing the sample project I got undefined references to STL members, so I had to add some libraries (in build phases): libc++
+  1. Enable —with-magick-plus-plus
+  2. Define CXX variable with proper compiler and CXXFLAGS with the arch flags, and add them to both intel and arm compilations
+  3. Add a new block of code joining all versions of libMagick++
+  4. When testing the sample project I got undefined references to STL members, so I had to add some libraries (in build phases): libc++
