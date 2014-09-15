@@ -1,12 +1,12 @@
 # Compilation script testing
 Here I will document the attempts to compile Magick++ for iOS.
 I tried to use the script  to compile imagemagick for iOS in the following scenario:
-*ImageMagick 6.8.9-7
-*clang Apple LLVM version 5.1 (clang-503.0.40) (based on LLVM 3.4svn)
+* ImageMagick 6.8.9-7
+* clang Apple LLVM version 5.1 (clang-503.0.40) (based on LLVM 3.4svn)
 Target: x86_64-apple-darwin13.3.0
 Thread model: posix
-*delegates (from magick’s ftp):
-**libpng: 1.6.13
+* delegates (from magick’s ftp):
+   * libpng: 1.6.13
 **libtiff: 4.0.3
 **libjpeg: 9a
 
