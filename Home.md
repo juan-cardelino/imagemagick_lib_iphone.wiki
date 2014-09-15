@@ -1,0 +1,31 @@
+# Compilation script testing
+Here I will document the attempts to compile Magick++ for iOS.
+I tried to use the script  to compile imagemagick for iOS in the following scenario:
+*ImageMagick 6.8.9-7
+*clang Apple LLVM version 5.1 (clang-503.0.40) (based on LLVM 3.4svn)
+Target: x86_64-apple-darwin13.3.0
+Thread model: posix
+*delegates (from magick’s ftp):
+**libpng: 1.6.13
+**libtiff: 4.0.3
+**libjpeg: 9a
+
+
+I’ve made it in two steps, first compiled magick (C version) as provided by Claudio, and after that modified the scripts to enable Magick++ compilation
+
+
+## Magick Compilation
+I had partial success, I found several issues that I list below. I was able to fix most of them, but one remains bothering me.
+1) I had to edit env.sh to change libpng version, because the script asked for 1.6.10, and current version is 1.6.13.
+2) It complained when compiling magick (after delegates) that it couldn’t find fontconfig, and as I don’t need it on mobile, I edited im_compile.sh to add the -—without-fontconfig (line 41). That went well, and it stopped complaining.
+3) Same happened with libcms2, I tried to add --without-lcms --without-lcms2 to the same line of im_compile.sh but it kept asking for it. After that I’ve found out that your scripts have some sort of ‘memory’. I deleted the whole build directory and then worked again.
+4) When trying the generated libraries in xcode, lib tiff complained about undefined references to lzma. I tried the following:
+4.1) modify both compile_im.sh and compile_tiff.sh and add the option —disable-lzma. This didn’t work. Generated lib tiff kept asking for lama
+4.2) Searched in the available frameworks and added liblzma (in build phases)
+
+## Magick++ Compilation
+In order to compile magick++ I had to make several changes.
+1) Enable —with-magick-plus-plus
+2) Define CXX variable with proper compiler and CXXFLAGS with the arch flags, and add them to both intel and arm compilations
+3) Add a new block of code joining all versions of libMagick++
+4) When testing the sample project I got undefined references to STL members, so I had to add some libraries (in build phases): libc++
