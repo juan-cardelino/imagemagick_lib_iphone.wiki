@@ -7,12 +7,10 @@ Target: x86_64-apple-darwin13.3.0
 Thread model: posix
 * delegates (from magick’s ftp):
    * libpng: 1.6.13
-**libtiff: 4.0.3
-**libjpeg: 9a
-
+   * libtiff: 4.0.3
+   * libjpeg: 9a
 
 I’ve made it in two steps, first compiled magick (C version) as provided by Claudio, and after that modified the scripts to enable Magick++ compilation
-
 
 ## Magick Compilation
 I had partial success, I found several issues that I list below. I was able to fix most of them, but one remains bothering me.
