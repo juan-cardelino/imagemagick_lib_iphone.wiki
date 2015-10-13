@@ -30,3 +30,9 @@ In order to compile magick++ I had to make several changes.
 
 ## Caveats
 1. Seems that in this context the constructor Image(std::string) is not defined. I don't know if this is a mistake or the intended behaviour.
+
+## Changelog
+*2014.09: first working version
+*2015.10: Medium changes to comply with XCode 7.0
+   * ./configure test was wrong, and tested building OSX executables instead of simulator ones, thus I had to add -mmin-iphone-version
+   *LDFLAGS and CFLAGS needed to be modified for INTEL targets adding SIMSDKROOT location 
