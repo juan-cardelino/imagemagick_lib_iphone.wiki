@@ -31,6 +31,17 @@ In order to compile magick++ I had to make several changes.
 ## Caveats
 1. Seems that in this context the constructor Image(std::string) is not defined. I don't know if this is a mistake or the intended behaviour.
 
+## Tested platforms
+* OSX Yosemite 10.10.5
+* ImageMagick 6.8.9-7
+* Apple LLVM version 7.0.0 (clang-700.0.72)
+Target: x86_64-apple-darwin14.5.0
+Thread model: posix
+* delegates (from magick’s ftp):
+   * libpng: 1.6.13
+   * libtiff: 4.0.3
+   * libjpeg: 9a
+
 ## Changelog
  * 2014.09: first working version
  * 2015.10: Medium changes to comply with XCode 7.0
