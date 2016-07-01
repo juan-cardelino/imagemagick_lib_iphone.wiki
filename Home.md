@@ -46,9 +46,11 @@ Thread model: posix
      * libpng: 1.6.13
      * libtiff: 4.0.3
      * libjpeg: 9a
+ * OSX El Capitan
 
 ## Changelog
  * 2014.09: first working version
  * 2015.10: Medium changes to comply with XCode 7.0
    * ./configure test was wrong, and tested building OSX executables instead of simulator ones, thus I had to add -mmin-iphone-version
    * LDFLAGS and CFLAGS needed to be modified for INTEL targets adding SIMSDKROOT location 
+ * 2016.07.01: Tested in OSX El Capitan and Magick 6.8.9-10
