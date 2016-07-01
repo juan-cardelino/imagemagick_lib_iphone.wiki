@@ -1,6 +1,6 @@
 #Quick Start (Without Delegates)
-* clone project to <proj_dir>
-* cd <proj_dir>
+* clone project to **proj_dir**
+* cd **proj_dir**
 * mkdir -p ./build/IMDelegates
 * Check iOS SDK version available (ls `xcode-select -print-path`/Platforms/iPhoneOS.platform/Developer/SDKs)
 # Compilation script testing
@@ -39,7 +39,9 @@ In order to compile magick++ I had to make several changes.
 ## Tested platforms
 * OSX Yosemite 10.10.5
   * ImageMagick 6.8.9-7
-  * Apple LLVM version 7.0.0 (clang-700.0.72) Target: x86_64-apple-darwin14.5.0 Thread model: posix
+  * Apple LLVM version 7.0.0 (clang-700.0.72)
+Target: x86_64-apple-darwin14.5.0 
+Thread model: posix
   * delegates (from magick’s ftp):
      * libpng: 1.6.13
      * libtiff: 4.0.3
