@@ -33,6 +33,10 @@ In order to compile magick++ I had to make several changes.
   3. Add a new block of code joining all versions of libMagick++
   4. When testing the sample project I got undefined references to STL members, so I had to add some libraries (in build phases): libc++
 
+## Tips:
+removing dependencies: Pango, X11, fftw
+adding or removing libstdc++ on compiler flags
+
 ## Caveats
 1. Seems that in this context the constructor Image(std::string) is not defined. I don't know if this is a mistake or the intended behaviour.
 
@@ -46,7 +50,9 @@ Thread model: posix
      * libpng: 1.6.13
      * libtiff: 4.0.3
      * libjpeg: 9a
- * OSX El Capitan
+ * OSX El Capitan 10.11.5
+   * ImageMagick 6.8.9-10
+   * Apple LLVM version 7.3.0 (clang-703.0.31) Target: x86_64-apple-darwin15.5.0
 
 ## Changelog
  * 2014.09: first working version
