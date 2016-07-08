@@ -1,6 +1,6 @@
 #Quick Start (Without Delegates)
-* use the repo from https://github.com/juan-cardelino/imagemagick_lib_iphone
-* clone the repository to **dev_dir**/imagemagick_lib_iphone
+* Clone the repo from https://github.com/juan-cardelino/imagemagick_lib_iphone to **dev_dir**/imagemagick_lib_iphone
+* Checkout branch dev (this branch has the modifications to compile without delegate)
 * cd **dev_dir**/imagemagick_lib_iphone
 * mkdir -p ./build/IMDelegates
 * Check iOS SDK version available (ls `xcode-select -print-path`/Platforms/iPhoneOS.platform/Developer/SDKs)
