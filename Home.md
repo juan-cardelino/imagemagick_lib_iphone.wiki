@@ -4,8 +4,10 @@
 * cd **dev_dir**/imagemagick_lib_iphone
 * mkdir -p ./build/IMDelegates
 * Check iOS SDK version available (ls `xcode-select -print-path`/Platforms/iPhoneOS.platform/Developer/SDKs)
+* Edit the env.sh script and add the correct SDK version
 * Download ImageMagick (supose version 6.8.9-7) and decompress it to the **dev_dir**/imagemagick_lib_iphone/build folder
 * cd **dev_dir**/imagemagick_lib_iphone
+* edit the flags.sh to add or modify required compilation options
 * run ./all.sh 6.8.9-7
 
 # Compilation script testing
