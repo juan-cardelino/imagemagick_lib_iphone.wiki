@@ -1,5 +1,6 @@
 #Quick Start (Without Delegates)
-* clone project to **dev_dir**/imagemagick_lib_iphone
+* use the repo from https://github.com/juan-cardelino/imagemagick_lib_iphone
+* clone the repository to **dev_dir**/imagemagick_lib_iphone
 * cd **dev_dir**/imagemagick_lib_iphone
 * mkdir -p ./build/IMDelegates
 * Check iOS SDK version available (ls `xcode-select -print-path`/Platforms/iPhoneOS.platform/Developer/SDKs)
