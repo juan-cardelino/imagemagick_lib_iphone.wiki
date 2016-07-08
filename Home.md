@@ -4,10 +4,14 @@
 * cd **dev_dir**/imagemagick_lib_iphone
 * mkdir -p ./build/IMDelegates
 * Check iOS SDK version available (ls `xcode-select -print-path`/Platforms/iPhoneOS.platform/Developer/SDKs)
+* Download ImageMagick (supose version 6.8.9-7) and decompress it to the **dev_dir**/imagemagick_lib_iphone/build folder
+* cd **dev_dir**/imagemagick_lib_iphone
+* run ./all.sh 6.8.9-7
+
 # Compilation script testing
 Here I will document the attempts to compile Magick++ for iOS.
 I tried to use the script  to compile imagemagick for iOS in the following scenario:
-* Download ImageMagick 6.8.9-7 and decompress it to the **dev_dir**/imagemagick_lib_iphone/build folder
+* ImageMagick 6.8.9-7 
 * clang Apple LLVM version 5.1 (clang-503.0.40) (based on LLVM 3.4svn)
 Target: x86_64-apple-darwin13.3.0
 Thread model: posix
